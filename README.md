@@ -36,22 +36,6 @@
   <!-- Add your website link later -->
   <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <h2 align="center">Contribution</h2>
 
 <p align="center">
