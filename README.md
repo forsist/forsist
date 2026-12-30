@@ -5,3 +5,10 @@
   <img src="https://img.shields.io/github/followers/forsist?style=for-the-badge&label=Followers&labelColor=000000&color=000000" alt="Followers" />
 </p>
 <h2 align="center">Know About Me</h2>
+<img align="left" width="200" src="./kurumi.jpg" alt="Kurumi" />
+
+<h3>Hey there! I'm Forsist.</h3>
+
+<p>I build desktop applications, Telegram tools and automation projects.</p>
+
+<br clear="left" />
