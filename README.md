@@ -7,8 +7,8 @@
 <h2 align="center">Know About Me</h2>
 <img align="left" width="200" src="./kurumi.jpg" alt="Kurumi" />
 
-<h3>Hey there! I'm Forsist.</h3>
+<h3>Welcome to my GitHub!</h3>
 
-<p>I build desktop applications, Telegram tools and automation projects.</p>
+<p>I'm Forsist, and my name is Danya. I develop customization tools, various applications, and turn my ideas into real projects.</p>
 
 <br clear="left" />
