@@ -20,13 +20,9 @@
 
 <h2 align="center">Top Projects</h2>
 
-<!-- Replace the project names and descriptions after publishing your repositories. -->
+<a href="https://github.com/forsist/MorhpGram"><img src="https://img.shields.io/badge/MorphGram-000000?style=for-the-badge&logo=github&logoColor=white" alt="MorphGram" /></a> — A customizable Telegram client for Windows with flexible chat layouts and widgets.
 
-<img src="https://img.shields.io/badge/Project_01-000000?style=for-the-badge&logo=github&logoColor=white" /> — Project description coming soon.
-
-<img src="https://img.shields.io/badge/Project_02-000000?style=for-the-badge&logo=github&logoColor=white" /> — Project description coming soon.
-
-<img src="https://img.shields.io/badge/Project_03-000000?style=for-the-badge&logo=github&logoColor=white" /> — Project description coming soon.
+<a href="https://github.com/forsist/Playerok-CDK"><img src="https://img.shields.io/badge/Playerok_CDX-000000?style=for-the-badge&logo=github&logoColor=white" alt="Playerok CDX" /></a> — Manage Playerok orders, reply to buyers, and automate delivery from Telegram.
 
 <h2 align="center">Connect</h2>
 
