@@ -9,6 +9,8 @@
 
 <h3>Welcome to my GitHub!</h3>
 
-<p>I'm Forsist, and my name is Danya. I develop customization tools, various applications, and turn my ideas into real projects.</p>
+<p>I'm Forsist, and my name is Danya. Here I share my projects for customizing various applications, develop automation software, and create other useful tools.</p>
+
+<p>I'm also learning different programming languages and exploring neural networks.</p>
 
 <br clear="left" />
